@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-16T04:19:40.130Z",
- "routes": 1667,
- "zones": 819,
+ "generated": "2026-11-30T13:28:54.335Z",
+ "routes": 1665,
+ "zones": 820,
  "zoneNames": [
   [
    "Zone de protection du biotope du plateau de Loëx",
@@ -83,6 +83,13 @@
   [
    "Auerhuhn-Fördergebiet Höhrohnen, Kernzone",
    null,
+   null,
+   null,
+   null
+  ],
+  [
+   null,
+   "Wegegebot",
    null,
    null,
    null
@@ -1395,19 +1402,12 @@
    "14",
    "winter",
    null
-  ],
-  [
-   "Wald-Wild-Schongebiet Mitteleck",
-   "Schongebiet",
-   "14",
-   "winter",
-   null
   ]
  ],
  "protectedAreaTypes": [
   [
    "- | -",
-   1485
+   1484
   ],
   [
    "4 | Naturschutzgebiet",
@@ -1686,6 +1686,10 @@
    6
   ],
   [
+   "4 | Geschützter Landschafteil",
+   6
+  ],
+  [
    "2 | Aesthetic Forest",
    6
   ],
@@ -1719,10 +1723,6 @@
   ],
   [
    "97 | Europaschutzgebiet",
-   5
-  ],
-  [
-   "97 | Europa-Vogelschutzgebiet und Fauna Flora Habitat",
    5
   ]
  ]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-16T04:19:40.130Z",
+ "generated": "2026-11-30T13:28:54.335Z",
  "source": "OpenStreetMap-Mitwirkende (ODbL)",
  "parts": [
   {
@@ -14,9 +14,9 @@
    "file": "wildschutz-1.geojson",
    "w": 7.52451,
    "s": 46.84925,
-   "e": 8.70005,
+   "e": 8.71021,
    "n": 47.51966,
-   "count": 11
+   "count": 12
   },
   {
    "file": "wildschutz-2.geojson",
