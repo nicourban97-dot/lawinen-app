@@ -1,3 +1,3 @@
-2026-12-11T21:26:25.853Z LAWIS: 4452 Ereignisse, im Gebiet 4308
-2026-12-11T21:26:25.855Z Details neu zu laden: 0
-2026-12-11T21:26:25.881Z Geschrieben: 4308 Ereignisse, Details geladen 0, fehlgeschlagen 0
+2026-12-12T20:08:08.483Z LAWIS: 4452 Ereignisse, im Gebiet 4308
+2026-12-12T20:08:08.485Z Details neu zu laden: 0
+2026-12-12T20:08:08.503Z Geschrieben: 4308 Ereignisse, Details geladen 0, fehlgeschlagen 0
