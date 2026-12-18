@@ -1,3 +1,4 @@
-2026-12-17T11:16:03.020Z LAWIS: 4452 Ereignisse, im Gebiet 4308
-2026-12-17T11:16:03.021Z Details neu zu laden: 0
-2026-12-17T11:16:03.083Z Geschrieben: 4308 Ereignisse, Details geladen 0, fehlgeschlagen 0
+2026-12-18T10:49:12.920Z Unfälle fehlgeschlagen, alte Dateien bleiben: Error: https://lawis.at/lawis_api/v2_3/incident/ 403
+    at getJSON (file:///home/runner/work/lawinen-app/lawinen-app/tools/unfaelle.mjs:18:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async file:///home/runner/work/lawinen-app/lawinen-app/tools/unfaelle.mjs:36:16
