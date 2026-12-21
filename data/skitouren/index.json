@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:01:34.478Z",
+ "generated": "2026-12-21T10:26:40.310Z",
  "source": "OpenStreetMap-Mitwirkende (ODbL)",
  "parts": [
   {
@@ -32,7 +32,7 @@
    "s": 45.67319,
    "e": 13.05859,
    "n": 47.79114,
-   "count": 334
+   "count": 335
   },
   {
    "file": "skitouren-4.geojson",
