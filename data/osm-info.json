@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:28:54.335Z",
+ "generated": "2026-12-28T11:17:27.385Z",
  "routes": 1665,
  "zones": 820,
  "zoneNames": [
@@ -1407,7 +1407,7 @@
  "protectedAreaTypes": [
   [
    "- | -",
-   1484
+   1490
   ],
   [
    "4 | Naturschutzgebiet",
@@ -1427,7 +1427,7 @@
   ],
   [
    "4 | -",
-   189
+   194
   ],
   [
    "5 | Landschaftsschutzgebiet",
@@ -1503,23 +1503,27 @@
   ],
   [
    "97 | Sito di Importanza Comunitaria",
-   41
+   40
   ],
   [
    "1 | Biosphärenreservat Kernzone",
    34
   ],
   [
-   "3 | Naturdenkmal",
-   32
+   "2 | -",
+   31
   ],
   [
-   "2 | -",
+   "3 | Naturdenkmal",
    31
   ],
   [
    "1 | National Forest",
    29
+  ],
+  [
+   "5 | Espace Naturel Sensible",
+   28
   ],
   [
    "7 | Geschützter Landschaftsteil",
@@ -1564,10 +1568,6 @@
   [
    "4 | Geschützter Landschaftsteil",
    17
-  ],
-  [
-   "5 | Espace Naturel Sensible",
-   16
   ],
   [
    "5 | parco fluviale del Po",
@@ -1650,6 +1650,10 @@
    9
   ],
   [
+   "1a | Fokozottan védett természeti terület",
+   9
+  ],
+  [
    "97 | Zona di Protezione Speciale",
    7
   ],
@@ -1719,10 +1723,6 @@
   ],
   [
    "- | water_protection_area",
-   5
-  ],
-  [
-   "97 | Europaschutzgebiet",
    5
   ]
  ]
